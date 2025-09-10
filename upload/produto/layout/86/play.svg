@@ -1,0 +1,14 @@
+                      <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="135" height="135" viewBox="0 0 135 135">
+  <defs>
+    <filter id="play" x="0" y="0" width="135" height="135" filterUnits="userSpaceOnUse">
+      <feOffset dy="7" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feFlood flood-color="#6f6f71" flood-opacity="0.6"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#play)">
+    <path id="play-2" data-name="play" d="M943.5,2585a43.5,43.5,0,1,0,43.5,43.5,43.5,43.5,0,0,0-43.5-43.5Zm0,78.844a35.346,35.346,0,1,1,35.344-35.344,35.342,35.342,0,0,1-35.344,35.344Zm17.59-37.349-24.895-13.864c-1.813-1.108-3.6-.215-3.6,1.983V2642.4c0,2.2,1.784,3.095,3.6,1.983l24.853-13.659c2.306-1.313,1.466-3.433.042-4.233Zm0,0" transform="translate(-876 -2568)" fill="#fff"/>
+  </g>
+</svg>

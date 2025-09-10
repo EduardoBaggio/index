@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38.88" height="38.876" viewBox="0 0 38.88 38.876">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1023" data-name="Rectangle 1023" width="38.88" height="38.876" transform="translate(-2 -2)" fill="#7400b8" stroke="#7400b8" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Group_2824" data-name="Group 2824" transform="translate(2 2)">
+    <g id="Group_2823" data-name="Group 2823" clip-path="url(#clip-path)">
+      <path id="Path_84863" data-name="Path 84863" d="M34.483,23.418a1.851,1.851,0,0,0-1.97-.633A16.519,16.519,0,0,1,12.11,2.363,1.852,1.852,0,0,0,9.434.231a18.517,18.517,0,0,0,6.633,34.491,19.264,19.264,0,0,0,2.412.153,18.478,18.478,0,0,0,16.16-9.412,1.832,1.832,0,0,0-.157-2.045Zm-18.164,9.3A16.5,16.5,0,0,1,10.059,2.2,18.531,18.531,0,0,0,32.674,24.84a16.5,16.5,0,0,1-16.356,7.875Z" transform="translate(0 0)" fill="#7400b8" stroke="#7400b8" stroke-width="1"/>
+      <path id="Path_84864" data-name="Path 84864" d="M283.935,63.44H289.6l-6.4,6.4a1.01,1.01,0,0,0,.714,1.722h8.116a1.01,1.01,0,0,0,0-2.02h-5.673l6.4-6.4h0a1.01,1.01,0,0,0-.714-1.722h-8.107a1.01,1.01,0,0,0,0,2.02Z" transform="translate(-262.498 -56.989)" fill="#7400b8" stroke="#7400b8" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

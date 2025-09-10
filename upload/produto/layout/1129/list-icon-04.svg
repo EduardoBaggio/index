@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45.35" height="51.432" viewBox="0 0 45.35 51.432">
+  <defs>
+    <linearGradient id="linear-gradient" x1="-0.255" y1="0.5" x2="0.755" y2="1.064" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f2cb00"/>
+      <stop offset="0.502" stop-color="#ee8802"/>
+      <stop offset="1" stop-color="#00aae4"/>
+    </linearGradient>
+  </defs>
+  <g id="noun-metabolism-5398790" transform="translate(-9.359 -6.338)">
+    <path id="Caminho_85005" data-name="Caminho 85005" d="M36.9,33.6a6.456,6.456,0,0,1,5.2-6.4A10.858,10.858,0,0,0,37.8,23,10.99,10.99,0,0,0,33,21.8a5.7,5.7,0,0,0-1.3.1A8.456,8.456,0,0,0,28.2,23a10.379,10.379,0,0,0-4.4,4.4,9.77,9.77,0,0,0-1.2,4.8v.3a7.635,7.635,0,0,1,2.7-.5,7.127,7.127,0,0,1,7.1,7.1,6.65,6.65,0,0,1-.9,3.4,7.569,7.569,0,0,0,1.5.1,10.18,10.18,0,0,0,7.5-3.2A6.4,6.4,0,0,1,36.9,33.6Z" fill="url(#linear-gradient)"/>
+    <path id="Caminho_85006" data-name="Caminho 85006" d="M27.3,21.1a9.772,9.772,0,0,1,3-1.1,4.943,4.943,0,0,0-8,5.8A11.958,11.958,0,0,1,27.3,21.1Z" fill="url(#linear-gradient)"/>
+    <circle id="Elipse_17" data-name="Elipse 17" cx="5" cy="5" r="5" transform="translate(20.3 34.2)" fill="url(#linear-gradient)"/>
+    <circle id="Elipse_18" data-name="Elipse 18" cx="4.4" cy="4.4" r="4.4" transform="translate(39 29.2)" fill="url(#linear-gradient)"/>
+    <path id="Caminho_85007" data-name="Caminho 85007" d="M33.8,9.6V7.4a1.021,1.021,0,0,0-1.7-.8l-4.8,3.6a1.028,1.028,0,0,0,0,1.7l4.9,3.5a1.081,1.081,0,0,0,1.7-.9V13.3A17.028,17.028,0,0,1,51,28.4a1.863,1.863,0,0,0,1.9,1.7,1.838,1.838,0,0,0,1.8-2A20.751,20.751,0,0,0,33.8,9.6Z" fill="url(#linear-gradient)"/>
+    <path id="Caminho_85008" data-name="Caminho 85008" d="M28,49.1a1.108,1.108,0,0,0-1.9.4l-.3,1.2A17.105,17.105,0,0,1,13.2,31.6a1.934,1.934,0,0,0-1.4-2.1h0A1.909,1.909,0,0,0,9.6,31,20.654,20.654,0,0,0,25,54.2l-.6,2.2a1.072,1.072,0,0,0,1.4,1.3l5.5-2.3a1.054,1.054,0,0,0,.4-1.7Z" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

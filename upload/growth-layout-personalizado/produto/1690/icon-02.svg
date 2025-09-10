@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="65.274" height="25.947" viewBox="0 0 65.274 25.947">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_760" data-name="Rectangle 760" width="65.274" height="25.947" fill="#482106"/>
+    </clipPath>
+  </defs>
+  <g id="Group_1310" data-name="Group 1310" transform="translate(3.394 -6)">
+    <g id="Group_1309" data-name="Group 1309" transform="translate(-3.394 6)" clip-path="url(#clip-path)">
+      <path id="Path_83231" data-name="Path 83231" d="M37.234,2.815H61.588a.873.873,0,0,1,.871.876v.6a.872.872,0,0,1-.871.871H37.234ZM3.04,0H2.833A2.836,2.836,0,0,0,0,2.833V18.714a7.244,7.244,0,0,0,7.233,7.238H30a7.245,7.245,0,0,0,7.238-7.238V7.978H61.588a3.692,3.692,0,0,0,3.686-3.686v-.6A3.7,3.7,0,0,0,61.588,0H3.04ZM2.815,2.833l31.6-.013V18.714A4.424,4.424,0,0,1,30,23.132H7.233a4.423,4.423,0,0,1-4.418-4.418Z" transform="translate(0 -0.002)" fill="#482106"/>
+      <path id="Path_83232" data-name="Path 83232" d="M11.23,14.736c-1.311.92-3.094.656-4.611.656a1.408,1.408,0,0,1,0-2.815c.956,0,2.375.44,2.838-.723a8.645,8.645,0,0,0,.449-2.5V2.64a1.408,1.408,0,0,1,2.815,0c0,2.833.063,5.675,0,8.508a4.073,4.073,0,0,1-1.491,3.587" transform="translate(18.358 4.465)" fill="#482106"/>
+    </g>
+  </g>
+</svg>

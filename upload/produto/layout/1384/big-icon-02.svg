@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="77.607" height="126.736" viewBox="0 0 77.607 126.736">
+  <defs>
+    <clipPath id="clip-path">
+      <rect x="-3" y="-22" width="77.607" height="126.736" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="Retângulo_1044" data-name="Retângulo 1044" width="71.607" height="81.736" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_de_rolagem_1" data-name="Grupo de rolagem 1" transform="translate(3 22)" clip-path="url(#clip-path)" style="isolation: isolate">
+    <g id="Grupo_2846" data-name="Grupo 2846" clip-path="url(#clip-path-2)">
+      <path id="Caminho_84878" data-name="Caminho 84878" d="M9.342,35.66a18.4,18.4,0,0,0,2.184,1.081,18.479,18.479,0,0,0,2.278.868,19.048,19.048,0,0,0,12.371-.6h0a19.6,19.6,0,0,0,10.6-10.135,19.188,19.188,0,0,0-9.9-25.265L26.8,1.577l-.056-.025-.123-.05A19.188,19.188,0,0,0,9.342,35.66M32.184,24.867A14.235,14.235,0,0,1,19.37,33.411l.2-.227a41.292,41.292,0,0,0,6.62-10.86,43.268,43.268,0,0,0,3.47-12.236c.016-.162.032-.321.045-.477a14.235,14.235,0,0,1,2.483,15.256M24.775,6.238c.459,1.45.274,6.526-2.995,14.006s-6.865,11.065-8.242,11.714c-.461-1.45-.274-6.526,2.993-14.006S23.4,6.887,24.775,6.238M13.984,5.9h0a14.467,14.467,0,0,1,4.816-1,42.136,42.136,0,0,0-6.824,11.139,41.63,41.63,0,0,0-3.6,12.485A14.239,14.239,0,0,1,6.072,13.46,14.592,14.592,0,0,1,13.984,5.9" transform="translate(0 0)" fill="#DC0676"/>
+      <rect id="Retângulo_1043" data-name="Retângulo 1043" width="40.644" height="20.484" transform="translate(23.412 62.128) rotate(-39.51)" fill="none" stroke="#DC0676" stroke-miterlimit="10" stroke-width="5"/>
+      <line id="Linha_85" data-name="Linha 85" x2="12.06" y2="14.626" transform="translate(33.708 53.791)" fill="none" stroke="#DC0676" stroke-miterlimit="10" stroke-width="5"/>
+      <line id="Linha_86" data-name="Linha 86" x2="12.06" y2="14.626" transform="translate(44.807 44.639)" fill="none" stroke="#DC0676" stroke-miterlimit="10" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

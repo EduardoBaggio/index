@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="42.16" height="42.075" viewBox="0 0 42.16 42.075">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_928" data-name="Rectangle 928" width="42.16" height="42.075" fill="none" stroke="#db0b23" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Group_1747" data-name="Group 1747" transform="translate(0 0)">
+    <g id="Group_1746" data-name="Group 1746" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="Path_84359" data-name="Path 84359" d="M46.585,11.981a6.344,6.344,0,0,1,.58-.668c2.2-2.2,6.069-2.718,7.834-2.842a.832.832,0,0,1,.885.885c-.124,1.765-.645,5.638-2.842,7.835a6.374,6.374,0,0,1-.662.575" transform="translate(-18.782 -3.415)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Path_84360" data-name="Path 84360" d="M36.188,31.832c1.129-1.194,3.931-3.776,7.131-3.894,3.148-.116,6.208,2.168,7.518,3.295A.844.844,0,0,1,50.79,32.5c-1.258,1.1-4.008,3.256-6.842,3.759" transform="translate(-14.59 -11.262)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Path_84361" data-name="Path 84361" d="M33.188,24.376c1.194-1.129,3.776-3.931,3.894-7.131.116-3.148-2.168-6.208-3.295-7.518a.844.844,0,0,0-1.269.047c-1.1,1.25-3.23,3.976-3.749,6.791" transform="translate(-11.599 -3.815)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Path_84362" data-name="Path 84362" d="M22.4,45.62c1.129-1.194,3.931-3.776,7.131-3.894,3.148-.116,6.208,2.168,7.518,3.295A.844.844,0,0,1,37,46.289c-1.259,1.105-4.014,3.26-6.85,3.76" transform="translate(-9.031 -16.821)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Path_84363" data-name="Path 84363" d="M21.948,26.3a17.324,17.324,0,0,0-1.957-2.782.845.845,0,0,0-1.269.047c-1.107,1.261-3.266,4.022-3.762,6.863" transform="translate(-6.031 -9.374)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Path_84364" data-name="Path 84364" d="M22.385,42.469c1.194-1.129,3.776-3.931,3.894-7.131a6.923,6.923,0,0,0-.1-1.411" transform="translate(-9.025 -13.679)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Path_84365" data-name="Path 84365" d="M12.745,63.537A11.566,11.566,0,0,1,8.4,60.563a.842.842,0,0,1,.043-1.154c1.129-1.194,3.93-3.776,7.131-3.894,3.148-.117,6.208,2.168,7.518,3.295a.844.844,0,0,1-.047,1.268C21.767,61.2,18.95,63.4,16.07,63.858" transform="translate(-3.303 -22.38)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Path_84366" data-name="Path 84366" d="M1,45.134C.885,48.334,3.267,50.952,4.38,52a.842.842,0,0,0,1.154-.043c1.194-1.129,3.776-3.93,3.894-7.131.117-3.148-2.168-6.208-3.295-7.518a.844.844,0,0,0-1.268.047C3.639,38.748,1.12,41.985,1,45.134Z" transform="translate(-0.403 -14.933)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <line id="Line_1" data-name="Line 1" x1="22.924" y2="22.924" transform="translate(1.593 17.642)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <line id="Line_2" data-name="Line 2" y1="2.351" x2="2.351" transform="translate(39.212 0.597)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <line id="Line_3" data-name="Line 3" y1="2.351" x2="2.351" transform="translate(23.929 0.597)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <line id="Line_4" data-name="Line 4" y1="2.351" x2="2.351" transform="translate(39.212 15.879)" fill="none" stroke="#db0b23" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

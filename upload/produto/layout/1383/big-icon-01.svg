@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="107.971" height="126" viewBox="0 0 107.971 126">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Retângulo_1037" data-name="Retângulo 1037" width="107.971" height="126" transform="translate(0 9.446)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_2839" data-name="Grupo 2839" transform="translate(0 -9.446)" clip-path="url(#clip-path)">
+    <path id="Caminho_84861" data-name="Caminho 84861" d="M47.523,74.093V27.972H4.5v77.942H25.2" transform="translate(11.325 24.878)" fill="none" stroke="#dc241d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.7"/>
+    <path id="Caminho_84862" data-name="Caminho 84862" d="M24.165,73.728H4.5V60.041H47.523" transform="translate(11.325 39.131)" fill="none" stroke="#dc241d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.7"/>
+    <rect id="Retângulo_1036" data-name="Retângulo 1036" width="52.142" height="15.224" transform="translate(11.275 37.628)" fill="none" stroke="#dc241d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.7"/>
+    <path id="Caminho_84863" data-name="Caminho 84863" d="M13.718,12.289s-2.487-4.508-9-7.157C1.729,3.918,4.579,1.35,7.653,1.35c4.73,0,12.211,1.78,15.993,8.148a67.659,67.659,0,0,0-6.874,1.5C15.457,11.5,13.718,12.289,13.718,12.289Z" transform="translate(10.861 13.047)" fill="none" stroke="#dc241d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.7"/>
+    <path id="Caminho_84864" data-name="Caminho 84864" d="M40.2,18.871V4.415c-4.731,0-13.95-.991-19.227,3.558,0,0,7.016.061,12.231,3.64A33.136,33.136,0,0,1,40.2,18.871Z" transform="translate(18.648 14.368)" fill="none" stroke="#dc241d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.7"/>
+    <path id="Caminho_84865" data-name="Caminho 84865" d="M26.308,6.879c-12.13,0-21.977,6.813-21.977,15.224H48.285C48.285,13.713,38.438,6.879,26.308,6.879Z" transform="translate(11.251 15.504)" fill="none" stroke="#dc241d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.7"/>
+    <path id="Caminho_84866" data-name="Caminho 84866" d="M21.713,35.307,15.991,47.8l9.038-2.183L20.52,58.761" transform="translate(16.433 28.138)" fill="none" stroke="#dc241d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.7"/>
+    <path id="Caminho_84867" data-name="Caminho 84867" d="M74.918,65.2H24.909a1.969,1.969,0,0,0-1.434.62,2.012,2.012,0,0,0-.539,1.473L24.159,88.4a3.3,3.3,0,0,0,3.277,3.013H45.966a3.318,3.318,0,0,0,3.276-3.067l.8-13.936H74.918a4.606,4.606,0,0,0,0-9.213ZM45.346,87.468H28.055L27,69.15H46.4Zm29.572-17H50.282l.079-1.316H74.918a.658.658,0,0,1,0,1.316Z" transform="translate(19.518 41.424)" fill="#dc241d"/>
+  </g>
+</svg>

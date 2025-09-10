@@ -1,0 +1,46 @@
+# --- wap.store robots.txt v3.0 --- #
+
+# ---- Negando acesso por user-agent ---- #
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: YandexBot
+Disallow: /
+
+# Regra para os demais agentes
+User-Agent: *
+
+# --------- Negando URLs --------- #
+
+# Negando URLs do checkout
+Disallow: /checkout/
+
+# ---- Negando parâmetros ---- #
+
+# Ordenação
+Disallow: *order=*
+
+# Filtro
+Disallow: *atributo=*
+
+# Itens por página
+Disallow: *ipp=*
+
+# Filtro de preço
+Disallow: *preco=*
+
+# Marca
+Disallow: *marca=*
+
+# Filtro genérico
+Disallow: *filtro=*
+
+# --------- Sitemaps --------- #
+
+sitemap: https://www.gsuplementos.com.br/xml/sitemap.xml
+sitemap: https://www.gsuplementos.com.br/xml/sitemap-imagens.xml
+sitemap: https://www.gsuplementos.com.br/xml/sitemap-categorias.xml
+sitemap: https://www.gsuplementos.com.br/xml/sitemap-landing-pages.xml
+sitemap: https://www.gsuplementos.com.br/xml/sitemap-listas-de-compras.xml
+sitemap: https://www.gsuplementos.com.br/xml/sitemap-paginas-institucionais.xml

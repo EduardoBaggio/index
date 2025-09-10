@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="54.79" height="47.232" viewBox="0 0 54.79 47.232">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.204" y1="0.349" x2="0.5" y2="0.746" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f2cb00"/>
+      <stop offset="0.502" stop-color="#ee8802"/>
+      <stop offset="1" stop-color="#00aae4"/>
+    </linearGradient>
+  </defs>
+  <path id="Caminho_84967" data-name="Caminho 84967" d="M56.845,22.114H45.509a15.114,15.114,0,1,0-30.229,0H3.945A1.016,1.016,0,0,0,3,23.059V53.288a1.016,1.016,0,0,0,.945.945h52.9a1.016,1.016,0,0,0,.945-.945V23.059A1.016,1.016,0,0,0,56.845,22.114ZM4.889,27.782H16.414a15.069,15.069,0,0,0,27.962,0H55.9V48.565H4.889ZM55.9,24v1.889H45.037A11.144,11.144,0,0,0,45.415,24ZM30.395,8.889A13.225,13.225,0,1,1,17.17,22.114,13.264,13.264,0,0,1,30.395,8.889ZM15.375,24a11.144,11.144,0,0,0,.378,1.889H4.889V24ZM55.9,52.343H4.889V50.454H55.9Z" transform="translate(-3 -7)" fill="url(#linear-gradient)"/>
+</svg>

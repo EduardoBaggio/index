@@ -1,0 +1,21 @@
+<svg id="fibras" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="60.452" height="60.346" viewBox="0 0 60.452 60.346">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Retângulo_956" data-name="Retângulo 956" width="60.451" height="60.346" fill="none" stroke="#ead8b5" stroke-width="2.5"/>
+    </clipPath>
+  </defs>
+  <g id="Grupo_1798" data-name="Grupo 1798" clip-path="url(#clip-path)">
+    <path id="Caminho_84528" data-name="Caminho 84528" d="M46.585,13.506a9.1,9.1,0,0,1,.831-.958c3.149-3.15,8.7-3.9,11.233-4.075a1.193,1.193,0,0,1,1.269,1.269c-.177,2.532-.924,8.086-4.074,11.237a9.141,9.141,0,0,1-.949.824" transform="translate(-6.718 -1.22)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <path id="Caminho_84529" data-name="Caminho 84529" d="M36.188,33.525c1.619-1.713,5.636-5.415,10.225-5.585,4.514-.167,8.9,3.11,10.779,4.725a1.211,1.211,0,0,1-.067,1.82c-1.8,1.584-5.747,4.67-9.811,5.391" transform="translate(-5.219 -4.023)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <path id="Caminho_84530" data-name="Caminho 84530" d="M35.105,30.853c1.712-1.62,5.414-5.638,5.584-10.228.167-4.515-3.109-8.9-4.724-10.782a1.21,1.21,0,0,0-1.819.067c-1.574,1.793-4.631,5.7-5.376,9.74" transform="translate(-4.149 -1.363)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <path id="Caminho_84531" data-name="Caminho 84531" d="M22.4,47.313c1.619-1.713,5.636-5.415,10.225-5.585,4.514-.167,8.9,3.11,10.779,4.725a1.211,1.211,0,0,1-.067,1.82c-1.806,1.585-5.755,4.676-9.822,5.393" transform="translate(-3.231 -6.008)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <path id="Caminho_84532" data-name="Caminho 84532" d="M24.98,27.62a24.846,24.846,0,0,0-2.806-3.99,1.211,1.211,0,0,0-1.819.068c-1.587,1.809-4.684,5.769-5.395,9.843" transform="translate(-2.158 -3.348)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <path id="Caminho_84533" data-name="Caminho 84533" d="M22.385,46.178c1.712-1.62,5.414-5.638,5.584-10.228a9.933,9.933,0,0,0-.141-2.024" transform="translate(-3.228 -4.886)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <path id="Caminho_84534" data-name="Caminho 84534" d="M14.721,67.023a16.584,16.584,0,0,1-6.23-4.266A1.209,1.209,0,0,1,8.552,61.1c1.619-1.713,5.635-5.416,10.225-5.585,4.514-.168,8.9,3.11,10.779,4.725a1.211,1.211,0,0,1-.068,1.819c-1.831,1.609-5.871,4.767-10,5.424" transform="translate(-1.181 -7.993)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <path id="Caminho_84535" data-name="Caminho 84535" d="M1.006,48.649c-.17,4.59,3.244,8.344,4.841,9.842A1.207,1.207,0,0,0,7.5,58.429c1.712-1.62,5.415-5.637,5.584-10.228.168-4.515-3.109-8.9-4.724-10.782a1.21,1.21,0,0,0-1.819.067C4.784,39.49,1.173,44.134,1.006,48.649Z" transform="translate(-0.144 -5.334)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <line id="Linha_1" data-name="Linha 1" x1="32.87" y2="32.878" transform="translate(2.285 25.304)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <line id="Linha_2" data-name="Linha 2" y1="3.372" x2="3.371" transform="translate(56.225 0.856)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <line id="Linha_3" data-name="Linha 3" y1="3.372" x2="3.371" transform="translate(34.312 0.856)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <line id="Linha_4" data-name="Linha 4" y1="3.372" x2="3.371" transform="translate(56.225 22.775)" fill="none" stroke="#ead8b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  </g>
+</svg>
